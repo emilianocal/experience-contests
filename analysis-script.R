@@ -305,10 +305,15 @@ par(mar = c(5, 4, 4, 2) + 0.1)  # reset margins to default
 
 ## Statistics ----------------------------------
 # Mortality
+
+### THIS SHOULD BE TURNED INTO WILCOX.TEST() SINCE IT'S PAIRED
+
 kruskal.test(total_mortality ~ previous_experience, data = mortdf)
+wilcox.test(total_mortality ~ previous_experience, data = mortdf)
 
 # Brood loss
 kruskal.test(brood_loss ~ previous_experience, data = imagesdf)
+wilcox.test(brood_loss ~ previous_experience, data = imagesdf)
 
 
 
